@@ -1,0 +1,28 @@
+#include <iostream>
+
+using namespace std;
+//1->prime
+//0->Notprime
+
+bool isprime(int n){
+for(int i=2;i<n;i++){
+    //Divide hogaya,not a prime number.
+    if(n%i==0){
+        return 0;
+    }
+}
+   return 1;
+}
+
+int main()
+{
+
+    int n;
+    cin>>n;
+    if(isprime(n)){
+        cout<<"prime no!"<<endl;
+    }
+    else{cout << "not prime!" << endl;
+    }
+    return 0;
+}
